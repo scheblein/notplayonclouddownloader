@@ -1,0 +1,12 @@
+services:
+  playon:
+    image: ghcr.io/scheblein/notplayonclouddownloader:latest
+    # Uncomment to build locally from source instead of pulling from GHCR:
+    # build: ..
+    container_name: notplayonclouddownloader
+    restart: unless-stopped
+    environment:
+      TZ: "America/New_York"
+    volumes:
+      - ./appdata:/appdata
+      - ./videos:/videos

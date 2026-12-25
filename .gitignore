@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local Docker volume contents (keep folder structure via .gitkeep, ignore tokens/logs/videos)
+appdata/*
+!appdata/.gitkeep
+videos/*
+!videos/.gitkeep
+docker/appdata/*
+!docker/appdata/.gitkeep
+docker/videos/*
+!docker/videos/.gitkeep
+
