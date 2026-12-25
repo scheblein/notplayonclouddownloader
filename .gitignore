@@ -232,3 +232,6 @@ docker/appdata/*
 docker/videos/*
 !docker/videos/.gitkeep
 
+# macOS
+.DS_Store
+
